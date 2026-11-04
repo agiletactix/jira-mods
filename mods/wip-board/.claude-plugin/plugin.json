@@ -1,0 +1,8 @@
+{
+  "name": "wip-board",
+  "version": "0.1.0",
+  "description": "/wip: a live pane of Jira work in progress by status, with WIP limits, aging and waiting items",
+  "author": { "name": "Danny J. Liu" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

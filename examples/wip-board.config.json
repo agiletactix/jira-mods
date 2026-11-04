@@ -1,0 +1,27 @@
+{
+  "site": "your-site.atlassian.net",
+  "email": "you@example.com",
+  "tokenFile": "~/.atlassian-token",
+  "boards": [
+    {
+      "name": "Team board",
+      "project": "ABC",
+      "statuses": [
+        { "name": "To Do", "aging": false },
+        { "name": "In Progress", "limit": 4 },
+        { "name": "In Review", "limit": 5 },
+        { "name": "Blocked" }
+      ]
+    },
+    {
+      "name": "Platform and ops",
+      "jql": "project in (DEF, GHI)",
+      "statuses": ["In Progress"]
+    }
+  ],
+  "waitingLabel": "waiting-on-me",
+  "agingDays": 7,
+  "refreshMinutes": 0,
+  "maxItemsPerStatus": 6,
+  "autoOpen": true
+}

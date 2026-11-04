@@ -1,0 +1,8 @@
+{
+  "name": "epic-progress",
+  "version": "0.1.0",
+  "description": "/epics: a live pane of Jira epic progress across teams, with an AI program summary",
+  "author": { "name": "Danny J. Liu" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

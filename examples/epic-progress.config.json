@@ -1,0 +1,12 @@
+{
+  "siteUrl": "https://your-site.atlassian.net",
+  "email": "you@example.com",
+  "tokenFile": "~/.atlassian-token",
+  "epicJql": "project = ABC AND issuetype = Epic AND statusCategory != Done",
+  "childJql": "parent in ({epics})",
+  "storyPointsField": "customfield_10016",
+  "summaryModel": "claude-haiku-5-5",
+  "refreshSeconds": 60,
+  "autoOpen": true,
+  "skipDescriptionPattern": ""
+}

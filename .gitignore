@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+*.log
+# the engine writes these for the editor
+.claude-plugin/types/
+**/.claude-plugin/types/
+# real settings live outside the repo, in ~/.claude/mods-data/
+config.json
+.env
+.env.*
+*.pem
+*.key

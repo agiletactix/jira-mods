@@ -1,0 +1,9 @@
+{
+  "name": "jira-mods",
+  "private": true,
+  "description": "Claude Code mods for people who live in Jira: /epics and /wip",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

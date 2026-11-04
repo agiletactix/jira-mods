@@ -1,0 +1,19 @@
+{
+  "name": "danny-jira-mods",
+  "description": "Claude Code mods for people who live in Jira: /epics and /wip",
+  "owner": {
+    "name": "Danny J. Liu"
+  },
+  "plugins": [
+    {
+      "name": "epic-progress",
+      "source": "./mods/epic-progress",
+      "description": "/epics: live Jira epic progress pane with an AI program summary."
+    },
+    {
+      "name": "wip-board",
+      "source": "./mods/wip-board",
+      "description": "/wip: live Jira work-in-progress pane by status, with WIP limits, aging and waiting items."
+    }
+  ]
+}

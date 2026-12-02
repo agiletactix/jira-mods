@@ -7,10 +7,20 @@ Two mods for Claude Code. Mods are plugins that run inside Claude Code: they dra
 | [epic-progress](#epics) | `/epics`, `/epics refresh`, `/epics setup` | A live pane of epic progress across teams, with an AI program summary for a leadership deck |
 | [wip-board](#wip) | `/wip`, `/wip refresh`, `/wip config` | A live pane of work in progress by status: counts against WIP limits (OVER highlighted), days in status with aging flags, and everything carrying a "waiting" label |
 
+## Fastest way: let your agent install it
+
+Open Claude Code in any folder and paste this one line:
+
+```
+Read https://raw.githubusercontent.com/agiletactix/jira-mods/main/AGENT-INSTALL.md and install the /epics and /wip mods for me. Ask before you change anything.
+```
+
+Your agent checks your Claude Code version, adds the marketplace, installs the mods you pick, and walks you through your settings file(s). It never reads, prints or asks you to paste your token. If you want to do it yourself, the manual steps are below, and they take about five minutes.
+
 ## Requirements
 
 - Claude Code 2.1.287 or later (`claude --version`), in the terminal or the desktop app's Code tab.
-- Mods turned on for your account. Run `claude plugin test` in any folder: "no hooks module to load" means mods can load.
+- Mods turned on for your account. Run `claude plugin install --help`. If the command exists, mods can load.
 - A Jira Cloud site, the email of an Atlassian account on it, and an API token for that account (id.atlassian.com > Security > API tokens).
 
 ## Install
